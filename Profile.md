@@ -1,0 +1,6 @@
+- **Overview:** your feeds, active feeds and articles.
+- **Groups:** your groups with role, members, feeds and the OPML link of each group (only shown if you are in a group).
+- **Appearance:** language (English or German) and one of six themes: Green Dark, Green Light, Nord, Dracula, Solarized Dark, Catppuccin.
+- **API access:** create or reset your token, link to the API docs. See [REST API](REST-API).
+- **Notifications:** your Apprise tag and the messages you want. See [Notifications](Notifications).
+- **Feed reader:** the name of your reader and its subscribe link, with `{url}` where the feed address goes. Every feed page then shows **Subscribe in <reader>**. You find the link in your reader's subscribe bookmarklet: everything from `https://` up to where the page address is appended. FreshRSS for example: `https://<freshrss-host>/i/?c=feed&a=add&url_rss={url}`. `javascript:` bookmarklets themselves are not accepted.
