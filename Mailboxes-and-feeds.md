@@ -4,7 +4,7 @@
 |-------|---------|
 | Name | Display name of the mailbox |
 | IMAP host / port | Port `993` by default, always encrypted (IMAPS) |
-| User / password | The password is stored encrypted with `FERNET_KEY` |
+| User / password | The password is stored encrypted with `FERNET_KEY`. Changing the host, port or user asks for the password again (since v14.1) |
 | Fetch interval | How often the feeds of this mailbox are fetched (default 15 minutes, `FETCH_INTERVAL`) |
 | Default mailbox | Preselected when you create a feed (private mailboxes only) |
 | Visibility | **Private** or a **group**; only shown if you manage a group |
