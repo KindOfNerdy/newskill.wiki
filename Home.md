@@ -10,6 +10,7 @@ Installation, configuration and the list of environment variables are in the [RE
 - [Statistics](Statistics): which feed delivers how much, and when
 - [Notifications](Notifications): messages via Apprise
 - [Profile](Profile): language, theme, API token, feed reader
+- [Local accounts](Local-accounts): login with username and password, invitations, forgotten passwords
 - [Administration](Administration): users, groups, settings
 - [REST API](REST-API): scripts, Home Assistant, n8n and dashboards
 

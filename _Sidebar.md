@@ -6,6 +6,7 @@
 - [Statistics](Statistics)
 - [Notifications](Notifications)
 - [Profile](Profile)
+- [Local accounts](Local-accounts)
 - [Administration](Administration)
 - [REST API](REST-API)
 

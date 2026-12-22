@@ -12,7 +12,7 @@ Newskill marks imported mails as read. It never deletes mails.
 
 ## First login
 
-Log in with your OIDC account. The start page shows **Getting started** with three steps. The card stays until you set a feed reader in your profile or hide it.
+Log in with your OIDC account, or with username and password ([Local accounts](Local-accounts), since v14.2). The start page shows **Getting started** with three steps. The card stays until you set a feed reader in your profile or hide it.
 
 1. **Add a mailbox:** enter the IMAP server and login, then check it with **Test connection**. Newskill only connects via IMAPS (encrypted). Errors are explained in plain words: login, server, port, certificate or folder.
 2. **Create your first feed:** pick the mailbox and the folder. Newskill loads the folders from the server; none is preselected, and the page warns you if you pick the inbox. Sent, drafts, spam and trash are hidden.

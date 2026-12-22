@@ -1,4 +1,4 @@
-- **Overview:** your feeds, active feeds and articles.
+- **Overview:** your feeds, active feeds and articles. With a local account you change your password here (since v14.2); all other devices are logged out.
 - **Groups:** your groups with role, members, feeds and the OPML link of each group (only shown if you are in a group).
 - **Appearance:** language (English or German) and one of six themes: Green Dark, Green Light, Nord, Dracula, Solarized Dark, Catppuccin.
 - **API access:** create or reset your token, link to the API docs. See [REST API](REST-API).

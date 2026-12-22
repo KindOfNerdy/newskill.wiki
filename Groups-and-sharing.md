@@ -1,4 +1,4 @@
-Groups come from the `groups` claim of your login provider and are synced at every login. `OIDC_GROUP_PREFIX` limits them to groups with a prefix. Group features only appear for users who are in a group.
+Groups come from the `groups` claim of your login provider and are synced at every login. Since v14.2 admins can also create groups by hand and assign local accounts to them. If the login provider sends a group with the same name, its members join that group. `OIDC_GROUP_PREFIX` limits them to groups with a prefix. Group features only appear for users who are in a group.
 
 Feeds and mailboxes are either **private** or belong to **exactly one group**. Your groups and roles are under **Profile › Groups**, including the OPML link of each group.
 
